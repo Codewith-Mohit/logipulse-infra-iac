@@ -9,6 +9,29 @@ variable "development_subscription_id" {
   type        = string
 }
 
+variable "backend_subscription_id" {
+  description = "The Azure subscription ID for the backend environment to store the Terraform state"
+  type        = string
+}
+
+variable "backend_resource_group_name" {
+  description = "The name of the resource group for the backend environment to store the Terraform state"
+  type        = string
+}
+
+variable "backend_storage_account_name" {
+  description = "The name of the storage account for the backend environment to store the Terraform state"
+  type        = string
+}
+variable "backend_container_name" {
+  description = "The name of the container in the storage account for the backend environment to store the Terraform state"
+  type        = string
+}
+variable "backend_key" {
+  description = "The key (path) in the container for the backend environment to store the Terraform state"
+  type        = string
+}
+
 variable "resource_group_name" {
   type        = string
   default     = "rg-logipulse-prod"
